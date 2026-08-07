@@ -1,0 +1,8 @@
+{
+  "name": "MoveMind AI",
+  "description": "Intelligent Smart Mobility & Logistics Assistant powered by Gemini AI for route optimization, traffic & delivery predictions, fleet management, fuel analytics, and smart mobility chat.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
